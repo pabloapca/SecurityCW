@@ -1,0 +1,11 @@
+*.log
+*.pyc
+__pycache__/
+targets/vuln3-32
+badfile
+pattern_file
+core
+tools/
+.vagrant/
+core.*
+work/
