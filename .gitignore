@@ -9,3 +9,4 @@ tools/
 .vagrant/
 core.*
 work/
+src/exploit_payload
