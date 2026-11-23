@@ -10,3 +10,4 @@ tools/
 core.*
 work/
 src/exploit_payload
+targets/vuln3-64
