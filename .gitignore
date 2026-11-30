@@ -11,3 +11,8 @@ core.*
 work/
 src/exploit_payload
 targets/vuln3-64
+src/detection_curve.csv
+targets/offset_finder_tests/stack
+targets/offset_finder_tests/vuln_nested
+targets/offset_finder_tests/vuln_doublebuf
+targets/offset_finder_tests/vuln_nested_static
