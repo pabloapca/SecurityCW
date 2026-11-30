@@ -138,7 +138,7 @@ so nothing is written to the shared folder.
 ### Automatic offset discovery (Design and Implementation) -> offset = 44
 
 ```bash
-python3 offset_finder.py
+python3 offset_finder.py ../targets/vuln3-32
 ```
 Expect: `offset to saved return address: 44` (matches Lab 4's manual value).
 
@@ -249,7 +249,7 @@ code.
 
 | Result | Command | Expected |
 |---|---|---|
-| Offset discovery | `offset_finder.py` | 44 |
+| Offset discovery | `offset_finder.py ../targets/vuln3-32` | 44 |
 | Offset generality | `offset_finder_test.py` | 44 / 32 / 96 / stack 36 |
 | Address safety | `robustness_test.py` | 98.5%, 18/20, 5/5 |
 | Byte independence | `eval_byte_independence.py` | shared run 4B, no cd80 |
